@@ -5,7 +5,7 @@
 Freelance developer building **automation that saves businesses hours every week** — Telegram bots, n8n / Make workflows, Python tools and AI integrations.
 
 <p>
-<a href="https://matinafzalzadeg1390-art.github.io/"><img src="https://img.shields.io/badge/Website-DarkByte-00C8FF?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+<a href="https://DarkByte000023.github.io/"><img src="https://img.shields.io/badge/Website-DarkByte-00C8FF?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 <a href="https://t.me/DarkByte000023"><img src="https://img.shields.io/badge/Telegram-@DarkByte000023-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
 <a href="https://www.linkedin.com/in/darkbyte-undefined-7ab323456/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://dev.to/darkbyte_0d9846c8932fc6be"><img src="https://img.shields.io/badge/dev.to-Articles-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
@@ -21,9 +21,9 @@ Freelance developer building **automation that saves businesses hours every week
 ## ⭐ Featured projects
 | Project | What it does |
 |---|---|
-| [telegram-ai-support-bot](https://github.com/matinafzalzadeg1390-art/telegram-ai-support-bot) | Telegram support bot: FAQ matching, LLM fallback, human handoff to admin |
-| [n8n-automation-workflows](https://github.com/matinafzalzadeg1390-art/n8n-automation-workflows) | Ready-to-import n8n workflows: Telegram shop orders → Google Sheets, website leads → Telegram, nightly sales report |
-| [Website](https://matinafzalzadeg1390-art.github.io/) | Services & contact page |
+| [telegram-ai-support-bot](https://github.com/DarkByte000023/telegram-ai-support-bot) | Telegram support bot: FAQ matching, LLM fallback, human handoff to admin |
+| [n8n-automation-workflows](https://github.com/DarkByte000023/n8n-automation-workflows) | Ready-to-import n8n workflows: Telegram shop orders → Google Sheets, website leads → Telegram, nightly sales report |
+| [Website](https://DarkByte000023.github.io/) | Services & contact page |
 
 ## 🧰 Stack
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
