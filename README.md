@@ -7,7 +7,6 @@ Freelance developer building **automation that saves businesses hours every week
 <p>
 <a href="https://DarkByte000023.github.io/"><img src="https://img.shields.io/badge/Website-DarkByte-00C8FF?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 <a href="https://t.me/DarkByte000023"><img src="https://img.shields.io/badge/Telegram-@DarkByte000023-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/darkbyte-undefined-7ab323456/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://dev.to/darkbyte_0d9846c8932fc6be"><img src="https://img.shields.io/badge/dev.to-Articles-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"></a>
 </p>
 
@@ -23,7 +22,14 @@ Freelance developer building **automation that saves businesses hours every week
 |---|---|
 | [telegram-ai-support-bot](https://github.com/DarkByte000023/telegram-ai-support-bot) | Telegram support bot: FAQ matching, LLM fallback, human handoff to admin |
 | [n8n-automation-workflows](https://github.com/DarkByte000023/n8n-automation-workflows) | Ready-to-import n8n workflows: Telegram shop orders → Google Sheets, website leads → Telegram, nightly sales report |
+| [AI-SIGNAL-PRO23](https://github.com/DarkByte000023/AI-SIGNAL-PRO23) | Android app for live crypto (Binance) market signals with an automated GitHub Actions build |
+| [Alavi-Portal-Android](https://github.com/DarkByte000023/Alavi-Portal-Android) | Android school portal app connected to a Supabase backend |
 | [Website](https://DarkByte000023.github.io/) | Services & contact page |
+
+## 🚀 How I work
+1. **Map** — a short chat to find the task that eats your time
+2. **Build** — a working bot or workflow, tested on your real data
+3. **Hand over** — clear docs, a short walkthrough, and support after launch
 
 ## 🧰 Stack
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
@@ -36,7 +42,10 @@ Freelance developer building **automation that saves businesses hours every week
 ![OpenAI API](https://img.shields.io/badge/LLM_APIs-412991?style=flat-square&logo=openai&logoColor=white)
 
 ## 📈 GitHub stats
-![stats](https://github-readme-stats.vercel.app/api?username=DarkByte000023&show_icons=true&theme=tokyonight&hide_border=true)
+<p>
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=DarkByte000023&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DarkByte000023&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ## 💬 Work with me
 Tell me the one task you still do by hand every day — I'll show you how to automate it.
