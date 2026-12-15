@@ -36,7 +36,7 @@ Freelance developer building **automation that saves businesses hours every week
 ![OpenAI API](https://img.shields.io/badge/LLM_APIs-412991?style=flat-square&logo=openai&logoColor=white)
 
 ## 📈 GitHub stats
-![stats](https://github-readme-stats.vercel.app/api?username=matinafzalzadeg1390-art&show_icons=true&theme=tokyonight&hide_border=true)
+![stats](https://github-readme-stats.vercel.app/api?username=DarkByte000023&show_icons=true&theme=tokyonight&hide_border=true)
 
 ## 💬 Work with me
 Tell me the one task you still do by hand every day — I'll show you how to automate it.
